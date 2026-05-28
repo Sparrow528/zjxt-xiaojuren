@@ -1,0 +1,624 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>专精特新 & 小巨人 完整资料 | 宇守信财税</title>
+<style>
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  background: linear-gradient(135deg, #f0f7ff 0%, #fff5e6 100%);
+  color: #333;
+  line-height: 1.8;
+  min-height: 100vh;
+}
+
+.header {
+  background: linear-gradient(135deg, #1F4E79 0%, #2E75B6 50%, #4A90D9 100%);
+  color: #fff;
+  padding: 50px 20px 40px;
+  text-align: center;
+  position: relative;
+  overflow: hidden;
+}
+.header::before {
+  content: '';
+  position: absolute;
+  top: -50%; left: -50%;
+  width: 200%; height: 200%;
+  background: radial-gradient(circle at 30% 50%, rgba(255,255,255,0.06) 0%, transparent 50%);
+  animation: float 20s ease-in-out infinite;
+}
+@keyframes float {
+  0%, 100% { transform: translate(0,0); }
+  50% { transform: translate(30px,-30px); }
+}
+.header h1 {
+  font-size: 2em;
+  font-weight: 700;
+  position: relative; z-index: 1;
+  letter-spacing: 2px;
+}
+.header .subtitle {
+  font-size: 1em; margin-top: 8px;
+  opacity: 0.9; position: relative; z-index: 1;
+}
+.header .tagline {
+  margin-top: 16px;
+  display: inline-block;
+  background: rgba(255,255,255,0.12);
+  backdrop-filter: blur(10px);
+  padding: 6px 20px;
+  border-radius: 20px;
+  font-size: 0.85em;
+  position: relative; z-index: 1;
+  border: 1px solid rgba(255,255,255,0.2);
+}
+
+.nav {
+  position: sticky; top: 0; z-index: 100;
+  background: rgba(31,78,121,0.95);
+  backdrop-filter: blur(10px);
+  padding: 8px 16px;
+  display: flex;
+  justify-content: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+.nav a {
+  color: rgba(255,255,255,0.8);
+  text-decoration: none;
+  padding: 5px 14px;
+  border-radius: 6px;
+  font-size: 0.85em;
+  transition: all 0.2s;
+  white-space: nowrap;
+}
+.nav a:hover, .nav a.active {
+  background: rgba(255,255,255,0.15);
+  color: #fff;
+}
+
+.section {
+  max-width: 920px;
+  margin: 30px auto;
+  padding: 0 20px;
+}
+.section-title {
+  font-size: 1.4em;
+  color: #1F4E79;
+  margin-bottom: 6px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.section-title .icon { font-size: 1.3em; }
+.section-desc {
+  color: #666;
+  font-size: 0.9em;
+  margin-bottom: 20px;
+  padding-left: 32px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 14px;
+  padding: 24px 28px;
+  margin-bottom: 24px;
+  box-shadow: 0 2px 16px rgba(0,0,0,0.05);
+  border: 1px solid rgba(0,0,0,0.04);
+}
+
+.card h3 {
+  color: #1F4E79;
+  font-size: 1.05em;
+  margin-bottom: 12px;
+  padding-bottom: 8px;
+  border-bottom: 2px solid #f0f4f8;
+}
+.card h4 {
+  color: #2E75B6;
+  font-size: 0.95em;
+  margin: 16px 0 8px;
+}
+.card p { font-size: 0.92em; color: #444; margin-bottom: 8px; }
+.card ul, .card ol { padding-left: 20px; margin-bottom: 10px; }
+.card li { font-size: 0.92em; color: #444; margin-bottom: 5px; }
+
+.card .highlight-box {
+  background: #f0f7ff;
+  border-left: 4px solid #2E75B6;
+  padding: 12px 16px;
+  border-radius: 0 8px 8px 0;
+  margin: 12px 0;
+  font-size: 0.9em;
+}
+
+/* Pyramid */
+.pyramid-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 20px 0;
+}
+.pyramid {
+  width: 100%;
+  max-width: 500px;
+}
+.pyramid-level {
+  text-align: center;
+  padding: 14px 10px;
+  margin-bottom: 4px;
+  color: #fff;
+  font-weight: 600;
+  border-radius: 6px;
+  font-size: 0.9em;
+}
+.pyramid-level:first-child { border-radius: 6px 6px 0 0; }
+.pyramid-level:last-child { border-radius: 0 0 6px 6px; }
+.pyramid-level.l1 { background: #1F4E79; max-width: 60%; margin: 0 auto 4px; }
+.pyramid-level.l2 { background: #2E75B6; max-width: 75%; margin: 0 auto 4px; }
+.pyramid-level.l3 { background: #4A90D9; max-width: 88%; margin: 0 auto 4px; }
+.pyramid-level.l4 { background: #8DB4E2; max-width: 100%; margin: 0 auto; }
+.pyramid-level .sub {
+  display: block;
+  font-weight: 400;
+  font-size: 0.8em;
+  margin-top: 2px;
+  opacity: 0.85;
+}
+
+/* Table */
+.table-wrap { overflow-x: auto; }
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.9em;
+}
+thead th {
+  background: #1F4E79;
+  color: #fff;
+  padding: 8px 10px;
+  text-align: center;
+  font-weight: 600;
+  white-space: nowrap;
+}
+tbody td {
+  padding: 8px 10px;
+  border-bottom: 1px solid #eee;
+  vertical-align: middle;
+}
+tbody td:first-child { font-weight: 600; color: #1F4E79; }
+tbody tr:hover { background: #f8faff; }
+tbody tr:nth-child(even) td { background: #fafcff; }
+
+/* Flow */
+.flow-wrap {
+  background: #f8faff;
+  border: 1px solid #e0e8f0;
+  border-radius: 10px;
+  padding: 16px 20px;
+  margin: 12px 0;
+}
+.flow-step {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 0;
+}
+.flow-step .dot {
+  width: 28px; height: 28px;
+  background: #2E75B6;
+  color: #fff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.8em;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+.flow-step .text { font-size: 0.9em; }
+.flow-arrow { text-align: center; color: #2E75B6; font-size: 1.2em; line-height: 0.8; }
+
+/* Badge */
+.badge {
+  display: inline-block;
+  padding: 1px 10px;
+  border-radius: 10px;
+  font-size: 0.78em;
+  font-weight: 600;
+}
+.badge-blue { background: #D6E4F0; color: #1F4E79; }
+.badge-green { background: #E2EFDA; color: #2D6A2D; }
+.badge-orange { background: #FCE4D6; color: #8B4513; }
+.badge-gold { background: #FFF3CD; color: #856404; }
+
+/* Tag inline */
+.tag {
+  display: inline-block;
+  font-size: 0.78em;
+  padding: 1px 8px;
+  border-radius: 6px;
+  margin: 0 2px;
+}
+.tag-blue { background: #D6E4F0; color: #1F4E79; }
+.tag-green { background: #E2EFDA; color: #2D6A2D; }
+
+/* CTA */
+.cta-box {
+  background: linear-gradient(135deg, #1F4E79, #2E75B6);
+  color: #fff;
+  border-radius: 14px;
+  padding: 30px 24px;
+  text-align: center;
+  margin-top: 10px;
+}
+.cta-box h3 { font-size: 1.15em; margin-bottom: 10px; }
+.cta-box p { font-size: 0.9em; opacity: 0.9; margin-bottom: 16px; line-height: 1.6; }
+.cta-btn {
+  display: inline-block;
+  background: #fff;
+  color: #1F4E79;
+  padding: 10px 30px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 0.95em;
+  transition: all 0.2s;
+}
+.cta-btn:hover { transform: translateY(-2px); box-shadow: 0 4px 15px rgba(0,0,0,0.2); }
+
+.footer {
+  text-align: center;
+  padding: 24px 20px;
+  color: #999;
+  font-size: 0.82em;
+  border-top: 1px solid #e8e8e8;
+  margin-top: 50px;
+}
+
+@media (max-width: 640px) {
+  .header h1 { font-size: 1.5em; }
+  .section-title { font-size: 1.2em; }
+  .card { padding: 18px 16px; }
+  .nav a { font-size: 0.78em; padding: 4px 10px; }
+  .pyramid-level { font-size: 0.82em; }
+}
+
+.fade-in {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.6s ease, transform 0.6s ease;
+}
+.fade-in.visible { opacity: 1; transform: translateY(0); }
+</style>
+</head>
+<body>
+
+<header class="header">
+  <h1>🏭 专精特新 & 小巨人</h1>
+  <p class="subtitle">认定标准 · 政策支持 · 申报指南 · 全面解读</p>
+  <span class="tagline">📘 宇守信财税 · 政策专题</span>
+</header>
+
+<nav class="nav" id="navbar">
+  <a href="#overview">概念层级</a>
+  <a href="#standard">认定标准</a>
+  <a href="#xiaojuren">小巨人</a>
+  <a href="#support">政策支持</a>
+  <a href="#flow">申报流程</a>
+  <a href="#qa">常见问题</a>
+</nav>
+
+<!-- ========== 概念层级 ========== -->
+<section class="section fade-in" id="overview">
+  <h2 class="section-title"><span class="icon">🏛️</span>概念层级与区别</h2>
+  <p class="section-desc">从入库培育到国家级认定，三级金字塔</p>
+
+  <div class="card">
+    <div class="pyramid-wrap">
+      <div class="pyramid">
+        <div class="pyramid-level l1">🥇 国家级专精特新"小巨人"<span class="sub">工信部认定 · 最高级别</span></div>
+        <div class="pyramid-level l2">🥈 省级专精特新中小企业<span class="sub">各省工信部门认定 · 有政策扶持</span></div>
+        <div class="pyramid-level l3">🥉 创新型中小企业<span class="sub">市级/省级入库 · 培育预备</span></div>
+        <div class="pyramid-level l4" style="background:#f0f4f8;color:#666;border:1px solid #d0d8e0;">广大中小企业</div>
+      </div>
+    </div>
+
+    <div class="table-wrap" style="margin-top:16px;">
+      <table>
+        <thead><tr><th>名称</th><th>认定主体</th><th>含金量</th><th>典型奖励</th></tr></thead>
+        <tbody>
+          <tr><td>创新型中小企业</td><td>市级/省级工信部门</td><td>基础门槛</td><td>入库培育、服务对接</td></tr>
+          <tr><td>省级专精特新</td><td>省级工信部门</td><td>⭐⭐⭐ 有含金量</td><td>一次性 20~50万</td></tr>
+          <tr><td>国家级"小巨人"</td><td>工信部</td><td>⭐⭐⭐⭐⭐ 最高级别</td><td>一次性 100~300万</td></tr>
+          <tr><td>重点小巨人</td><td>财政部+工信部</td><td>⭐⭐⭐⭐⭐ 顶级</td><td>中央财政 600~1000万</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 认定标准 ========== -->
+<section class="section fade-in" id="standard">
+  <h2 class="section-title"><span class="icon">📊</span>专精特新中小企业认定标准</h2>
+  <p class="section-desc">满分100分，≥60分通过（省级认定）</p>
+
+  <div class="card">
+    <div class="highlight-box">
+      <strong>基本条件：</strong> 境内注册 · 符合中小企业划型 · 已入库创新型中小企业 · 无经营异常/失信
+    </div>
+
+    <h4>📌 四维评分体系</h4>
+
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>维度</th><th style="width:80px">分值</th><th>核心指标</th><th style="width:100px">满分条件</th></tr></thead>
+        <tbody>
+          <tr>
+            <td style="color:#1F4E79;font-weight:700;">专业化</td>
+            <td style="text-align:center;">25分</td>
+            <td>主营业务收入占比 ≥70%<br>收入增长率（近2年平均）<br>从业年限 ≥3年</td>
+            <td style="font-size:0.85em;">占比≥70%得10分<br>增长≥15%得10分</td>
+          </tr>
+          <tr>
+            <td style="color:#2E75B6;font-weight:700;">精细化</td>
+            <td style="text-align:center;">25分</td>
+            <td>数字化水平 · 质量管理体系<br>净利润率 · 资产负债率</td>
+            <td style="font-size:0.85em;">利润率≥10%得10分<br>负债率≤50%得5分</td>
+          </tr>
+          <tr>
+            <td style="color:#7B5EA7;font-weight:700;">特色化</td>
+            <td style="text-align:center;">15分</td>
+            <td>属于地方重点产业<br>产业链关键环节 · 品牌特色</td>
+            <td style="font-size:0.85em;">各省差异较大</td>
+          </tr>
+          <tr>
+            <td style="color:#D4622B;font-weight:700;">创新能力</td>
+            <td style="text-align:center;">35分</td>
+            <td>研发投入占比 · 研发人员占比<br>知识产权数量 · 研发机构</td>
+            <td style="font-size:0.85em;">占比≥5%得10分<br>发明专利≥2项得10分</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4 style="margin-top:20px;">🚀 直通车（免评分直接认定）</h4>
+    <p>满足以下<strong>任一</strong>即可：</p>
+    <ol>
+      <li>近3年获得<strong>国家级科技奖励</strong>（排名前5）</li>
+      <li>近3年进入"创客中国"大赛<strong>全国50强</strong></li>
+      <li>拥有经认定的<strong>省部级以上研发机构</strong></li>
+    </ol>
+  </div>
+</section>
+
+<!-- ========== 小巨人 ========== -->
+<section class="section fade-in" id="xiaojuren">
+  <h2 class="section-title"><span class="icon">🥇</span>国家级"小巨人"认定标准</h2>
+  <p class="section-desc">四项核心指标 + 主导产品要求</p>
+
+  <div class="card">
+    <h4>四项核心硬指标</h4>
+
+    <table style="margin-bottom:16px;">
+      <thead><tr><th style="width:80px">维度</th><th>具体标准</th></tr></thead>
+      <tbody>
+        <tr>
+          <td style="color:#1F4E79;">专业化</td>
+          <td>主营收入占比 ≥70% · 细分市场占有率 ≥全国10% 或全省第一 · 从业年限 ≥3年</td>
+        </tr>
+        <tr>
+          <td style="color:#2E75B6;">精细化</td>
+          <td>取得管理体系认证（ISO9001等）或产品通过发达国家认证 · 资产负债率 ≤70%</td>
+        </tr>
+        <tr>
+          <td style="color:#7B5EA7;">特色化</td>
+          <td>拥有自主品牌 · 主导产品属于<strong>"六基"领域</strong>或<strong>制造强国十大重点产业</strong></td>
+        </tr>
+        <tr>
+          <td style="color:#D4622B;">创新能力</td>
+          <td>
+            <strong>研发投入：</strong>营收≥1亿需≥3% / 5000万~1亿需≥6% / <5000万需≥10%<br>
+            <strong>研发人员：</strong>占比 ≥20%（或≥30人）<br>
+            <strong>知识产权：</strong>有效发明专利 ≥2项（或实用新型/软著 ≥5项）<br>
+            <strong>研发机构：</strong>自建或联建研发机构
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+    <h4>🎯 主导产品要求（须符合其一）</h4>
+    <ul>
+      <li>制造业<strong>核心基础零部件</strong>、<strong>关键基础材料</strong>、<strong>先进基础工艺</strong></li>
+      <li>产业链关键领域<strong>"补短板""填空白"</strong></li>
+      <li>新一代信息技术、高端装备制造、生物医药等<strong>重点领域</strong></li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <h4>💡 判断企业能否申报小巨人—快速自查</h4>
+    <div class="highlight-box">
+      ✅ 营收≥5000万？<br>
+      ✅ 研发占比达标？<br>
+      ✅ 发明专利≥2项？<br>
+      ✅ 细分市场占有率能自证全国前10%？<br>
+      ✅ 资产负债率≤70%？<br>
+      ✅ 主导产品属于"六基"领域？
+    </div>
+    <p style="font-size:0.88em;color:#888;">以上全符合 → 有申报可能。缺任何一项建议先补短板。</p>
+  </div>
+</section>
+
+<!-- ========== 政策支持 ========== -->
+<section class="section fade-in" id="support">
+  <h2 class="section-title"><span class="icon">💰</span>政策支持与奖励</h2>
+
+  <div class="card">
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>认定层级</th><th style="min-width:180px">典型奖励（各省有差异）</th><th>其他福利</th></tr></thead>
+        <tbody>
+          <tr><td>创新型中小企业</td><td>入库培育·优先对接服务资源</td><td>创新创业大赛推荐</td></tr>
+          <tr><td>省级专精特新</td><td><strong>一次性 20~50万元</strong></td><td>优先推荐申报国家级</td></tr>
+          <tr><td>国家级小巨人</td><td><strong>一次性 100~300万元</strong>（省市叠加）</td><td>北交所绿色通道·专项贷款</td></tr>
+          <tr><td>重点小巨人</td><td><strong>中央财政 600~1000万元</strong>（3年拨付）</td><td>最高级别扶持</td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <h4 style="margin-top:20px;">🎁 隐形福利</h4>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:10px;margin-top:10px;">
+      <div style="background:#f0f7ff;padding:12px 14px;border-radius:10px;text-align:center;">
+        <div style="font-size:1.5em;margin-bottom:4px;">🏦</div>
+        <div style="font-size:0.85em;font-weight:600;">专精特新专项贷款</div>
+        <div style="font-size:0.78em;color:#666;">利率优惠·无抵押信用贷</div>
+      </div>
+      <div style="background:#f0faf0;padding:12px 14px;border-radius:10px;text-align:center;">
+        <div style="font-size:1.5em;margin-bottom:4px;">📈</div>
+        <div style="font-size:0.85em;font-weight:600;">北交所绿色通道</div>
+        <div style="font-size:0.78em;color:#666;">专精特新重点培育对象</div>
+      </div>
+      <div style="background:#fff8f0;padding:12px 14px;border-radius:10px;text-align:center;">
+        <div style="font-size:1.5em;margin-bottom:4px;">🛒</div>
+        <div style="font-size:0.85em;font-weight:600;">政府采购优先</div>
+        <div style="font-size:0.78em;color:#666;">纳入优质供应商目录</div>
+      </div>
+      <div style="background:#f5f0ff;padding:12px 14px;border-radius:10px;text-align:center;">
+        <div style="font-size:1.5em;margin-bottom:4px;">🧾</div>
+        <div style="font-size:0.85em;font-weight:600;">研发费用加计扣除</div>
+        <div style="font-size:0.78em;color:#666;">100%加计扣除叠加享受</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 申报流程 ========== -->
+<section class="section fade-in" id="flow">
+  <h2 class="section-title"><span class="icon">📋</span>申报流程 & 有效期</h2>
+
+  <div class="card">
+    <div class="flow-wrap">
+      <div class="flow-step">
+        <div class="dot">1</div>
+        <div class="text"><strong>企业自评</strong> — 对照标准自我评估是否符合条件</div>
+      </div>
+      <div class="flow-arrow">↓</div>
+      <div class="flow-step">
+        <div class="dot">2</div>
+        <div class="text"><strong>创新型中小企业入库</strong> — 登录工信部培育平台填报</div>
+      </div>
+      <div class="flow-arrow">↓</div>
+      <div class="flow-step">
+        <div class="dot">3</div>
+        <div class="text"><strong>市级审核 → 省级公示</strong> — 确认为创新型中小企业</div>
+      </div>
+      <div class="flow-arrow">↓</div>
+      <div class="flow-step">
+        <div class="dot">4</div>
+        <div class="text"><strong>申报专精特新</strong> — 符合条件后通过平台申报 → 省级评审→公示认定</div>
+      </div>
+      <div class="flow-arrow">↓</div>
+      <div class="flow-step">
+        <div class="dot">5</div>
+        <div class="text"><strong>申报小巨人</strong> — 省级推荐→工信部评审→公示认定</div>
+      </div>
+    </div>
+
+    <div style="display:flex;gap:16px;flex-wrap:wrap;margin-top:12px;">
+      <div style="flex:1;min-width:200px;background:#f0f7ff;padding:12px 16px;border-radius:10px;">
+        <div style="font-weight:700;color:#1F4E79;font-size:0.9em;">🌐 填报平台</div>
+        <div style="font-size:0.88em;margin-top:4px;">https://zjtx.miit.gov.cn</div>
+        <div style="font-size:0.8em;color:#888;">优质中小企业梯度培育平台</div>
+      </div>
+      <div style="flex:1;min-width:200px;background:#f0faf0;padding:12px 16px;border-radius:10px;">
+        <div style="font-weight:700;color:#2D6A2D;font-size:0.9em;">⏱️ 有效期</div>
+        <div style="font-size:0.88em;margin-top:4px;">有效期 <strong>3年</strong>，到期复核</div>
+        <div style="font-size:0.8em;color:#888;">复核不通过取消资格</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ========== 常见问题 ========== -->
+<section class="section fade-in" id="qa">
+  <h2 class="section-title"><span class="icon">❓</span>常见问题 & 注意事项</h2>
+
+  <div class="card">
+    <h4>❌ 常见被否决原因</h4>
+    <ol>
+      <li><strong>细分市场占有率数据不充分</strong> — 没有第三方证明或自证逻辑不合理</li>
+      <li><strong>知识产权质量不够</strong> — 只有外观设计/软著，缺少发明专利</li>
+      <li><strong>研发投入占比不达标</strong> — 研发费用归集不规范，无法提供充分佐证</li>
+      <li><strong>资产负债率超标</strong> — &gt;70%直接不达标</li>
+      <li><strong>主导产品不符合"六基"领域</strong> — 不属于国家支持方向</li>
+    </ol>
+
+    <h4 style="margin-top:20px;">💡 财税服务切入点（你的专业优势）</h4>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;margin-top:10px;">
+      <div style="border:1px solid #e0e8f0;border-radius:10px;padding:14px;background:#fafcff;">
+        <div style="font-weight:600;color:#1F4E79;font-size:0.9em;">📊 研发费用归集辅导</div>
+        <div style="font-size:0.82em;color:#666;margin-top:4px;">建立规范的辅助账，确保研发占比达标</div>
+      </div>
+      <div style="border:1px solid #e0e8f0;border-radius:10px;padding:14px;background:#fafcff;">
+        <div style="font-weight:600;color:#1F4E79;font-size:0.9em;">📋 申报材料辅导</div>
+        <div style="font-size:0.82em;color:#666;margin-top:4px;">细分市场占有率说明、财务数据整理</div>
+      </div>
+      <div style="border:1px solid #e0e8f0;border-radius:10px;padding:14px;background:#fafcff;">
+        <div style="font-weight:600;color:#1F4E79;font-size:0.9em;">🔍 事前合规体检</div>
+        <div style="font-size:0.82em;color:#666;margin-top:4px;">提前检查申报资格，规避否决风险</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="section">
+  <div class="cta-box">
+    <h3>📞 需要申报辅导？</h3>
+    <p>
+      宇守信财税提供专精特新/小巨人申报辅导服务<br>
+      研发费用归集 → 材料整理 → 全程跟踪
+    </p>
+    <a href="#" class="cta-btn" onclick="document.getElementById('qrcode-modal').style.display='flex';return false;">📱 扫码咨询</a>
+  </div>
+</div>
+
+<!-- 二维码弹窗 -->
+<div id="qrcode-modal" style="display:none;position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,0.5);z-index:999;justify-content:center;align-items:center;" onclick="this.style.display='none'">
+  <div style="background:#fff;border-radius:16px;padding:30px;text-align:center;max-width:320px;box-shadow:0 10px 40px rgba(0,0,0,0.3);" onclick="event.stopPropagation()">
+    <div style="font-size:1.15em;font-weight:700;color:#1F4E79;margin-bottom:12px;">📱 扫码咨询申报</div>
+    <img src="https://api.qrserver.com/v1/create-qr-code/?size=250x250&data=hongchunyu042896" alt="微信二维码" style="width:220px;height:220px;border-radius:8px;">
+    <div style="margin-top:10px;color:#666;font-size:0.85em;">长按识别 · 添加洪老师</div>
+    <div style="margin-top:4px;color:#999;font-size:0.82em;">微信号：hongchunyu042896</div>
+    <div style="margin-top:14px;padding:8px 0;border-top:1px solid #eee;">
+      <button onclick="document.getElementById('qrcode-modal').style.display='none'" style="border:none;background:#f0f0f0;padding:8px 28px;border-radius:6px;cursor:pointer;font-size:0.85em;color:#666;">关闭</button>
+    </div>
+  </div>
+</div>
+
+<footer class="footer">
+  <p>© 2026 宇守信财税 · 以上内容仅供参考，具体政策以当地工信部门最新文件为准</p>
+  <p style="margin-top:4px;">资料整理日期：2026年5月</p>
+</footer>
+
+<script>
+const observer = new IntersectionObserver(entries => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+}, { threshold: 0.1 });
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+const sections = document.querySelectorAll('.section');
+const navLinks = document.querySelectorAll('.nav a');
+window.addEventListener('scroll', () => {
+  let current = '';
+  sections.forEach(s => {
+    if(window.scrollY >= s.offsetTop - 80) current = s.id;
+  });
+  navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + current));
+});
+</script>
+</body>
+</html>
